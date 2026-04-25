@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "raw_data"
+		},
+		{
+			"path": "python_results"
+		},
+		{
+			"path": "src"
+		}
+	]
+}

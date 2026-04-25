@@ -1,0 +1,12 @@
+.qodo
+# log files
+*.log
+
+# annoying Office temp files
+*~$*
+
+# vscode files
+*.vscode
+
+# output folders
+python_results/
